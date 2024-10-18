@@ -1,0 +1,1 @@
+from components.arguments.text_cls.arguments import DataTrainingArguments, ModelArguments

@@ -1,0 +1,1 @@
+from trainers.text_cls.trainer import TextCLSTrainer

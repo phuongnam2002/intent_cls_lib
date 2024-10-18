@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="a7377969-8243-4538-ad3f-324e6af16999" name="A40">
+        <fileTransfer rootFolder="/home/namdp" accessType="SFTP" host="183.81.34.200" port="2234" sshConfigId="13283390-6b42-4e7f-b9b5-707097082550" sshConfig="namdp@183.81.34.200:2234 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" keepAliveTimeout="0" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>

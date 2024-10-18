@@ -143,6 +143,12 @@ class ModelArguments:
     model_name_or_path: str = field(
         metadata={"help": "Path to pretrained model or model identifier from huggingface"}
     )
+    model_binary_name_or_path: str = field(
+        metadata={"help": "Path to pretrained binary model or model identifier from huggingface"}
+    )
+    model_six_name_or_path: str = field(
+        metadata={"help": "Path to pretrained six model or model identifier from huggingface"}
+    )
     config_name: str | None = field(
         default=None,
         metadata={"help": "Pretrained config name or path if not the same as model_name"}
