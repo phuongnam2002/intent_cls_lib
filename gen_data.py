@@ -30,9 +30,9 @@ def process_generated_text(text: str) -> list[dict[str, str]]:
     return list_generated_texts
 
 
-genai.configure(api_key='AIzaSyBhwyfGISGmqYYJVeDbRNaZPcjfSd1bvOg')
+genai.configure(api_key='')
 
-model = genai.GenerativeModel('gemini-1.5-flash')
+model = genai.GenerativeModel('gemini-2.5-flash')
 
 ACCOUNT_BANNED_LOGIN_FAILED = pd.read_json('/home/namdp/intent_cls/data/raw_intent/account_banned_login_failed.json')
 ASK_WORK_TIME = pd.read_json('/home/namdp/intent_cls/data/raw_intent/ask_work_time.json')
